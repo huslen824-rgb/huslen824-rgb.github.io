@@ -31,10 +31,6 @@ h1 {
 .word3 { color: #77dd77; }
 .word4 { color: #ff4e8b; }
 
-.hearts {
-    font-size: 30px;
-}
-
 .sun {
     position: absolute;
     top: 40px;
@@ -75,17 +71,13 @@ button {
         <span class="word2">valentine?</span>
     </h1>
 
-    <div class="hearts">❤️ 💖 💕</div>
+    <div style="font-size:30px;">❤️ 💖 💕</div>
 
     <div class="buttons">
         <button id="yes" onclick="yesClicked()">YES</button>
         <button id="no">NO</button>
     </div>
 </div>
-
-<audio autoplay loop>
-    <source src="heatwaves.mp3" type="audio/mpeg">
-</audio>
 
 <script>
 const noBtn = document.getElementById("no");
